@@ -48,7 +48,7 @@ Update application.yml or application.properties:
 
 spring.datasource.url=jdbc:mysql://localhost:3306/ingestion_db
 spring.datasource.username=root
-spring.datasource.password=your_password
+spring.datasource.password=password
 
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=false
